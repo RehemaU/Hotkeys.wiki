@@ -6,4 +6,4 @@
 
 실행 ctrl + F11
 
-
+create new : ctrl + n
