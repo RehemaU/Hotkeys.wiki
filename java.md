@@ -8,3 +8,4 @@
 * create new : ctrl + n
 * 자동임포트 ctrl + shift + m
 * 자동줄맞춤 ctrl + shift + f
+* 자동완성 ctrl + space
